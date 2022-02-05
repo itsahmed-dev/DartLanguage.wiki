@@ -1,6 +1,3 @@
-## [Introduction]
-[Introduction]: https://github.com/itsahmed-dev/DartLanguage/wiki/Introduction-to-Dart/
-
 ## Comments
 
 ## Syntax
